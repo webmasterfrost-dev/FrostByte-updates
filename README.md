@@ -17,7 +17,7 @@ Every platform has a card in **Destinations**. Click **Connect account** or **Ho
 | Platform | How |
 |---|---|
 | **Twitch** | Click **Connect account**, sign in in your browser and allow FrostByte. Your key and server are filled in for you. |
-| **YouTube** | Click **Ask for access** on the card and send the Google address you use for YouTube. Once you hear you have been added, click **Connect account**. No waiting: copy your stream key from YouTube Studio > **Create > Go live > Stream** and paste it on the card. First time live? Verify your channel in YouTube Studio first; that can take up to 24 hours. |
+| **YouTube** | In YouTube Studio open **Create > Go live > Stream**, copy your stream key and paste it on the YouTube card. For chat, click **Set up YouTube chat** there. First time live? Verify your channel in YouTube Studio first; that can take up to 24 hours. |
 | **Kick** | On kick.com open **Creator Dashboard > Channel > Stream URL and Key**, copy both and paste them on the Kick card. For chat, enter your channel name. |
 | **TikTok** | Click **Get my key** on the card, copy the Server URL and Stream key from TikTok LIVE Center, then click **Paste server + key**. The key is new each time you go live. TikTok decides which accounts get one. |
 
